@@ -81,4 +81,4 @@ Search and filter for charging stations
 📄 License
 
 This project is for educational and demonstration purposes.
-All rights reserved © EVONTHEGO.
+All rights reserved © ChargeScout.
